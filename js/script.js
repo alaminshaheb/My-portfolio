@@ -1,13 +1,16 @@
 const { jsx } = require("react/jsx-runtime");
 
 // toggle icon navbar
+
+
 let menuIcon = document.querySelector('#menu-icon');
 let navbar = document.querySelector('.navbar');
 
-menuIcon.onclick = () => {
-    menuIcon.classList.toggle('bx-x');
+menuIcon.addEventListener('click', () => {
     navbar.classList.toggle('active');
-};
+});
+
+
 
 // scroll section active link
 
@@ -64,3 +67,7 @@ const typed = new Typed('.multiple-text',{
     backDelay:1000,
     loop: true
 })
+
+
+
+

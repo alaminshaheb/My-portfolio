@@ -43,6 +43,43 @@
     .header.sticky {
       border-bottom: .1rem solid rgba(0, 0, 0, 2);
     }
+#menu-icon {
+  font-size: 30px;
+  cursor: pointer;
+  display: none;
+}
+
+/* Navbar basic */
+.navbar {
+  display: flex;
+  gap: 20px;
+}
+
+/* For mobile */
+@media (max-width: 768px) {
+  #menu-icon {
+    display: block;
+  }
+
+  .navbar {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 1rem 3%;
+    background: var(--bg-color);
+    border-top: .1rem solid rgba(0, 0, 0, .2);
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .2);
+    display: none;
+    z-index: 1000;
+}
+
+
+  .navbar.active {
+    display: block;
+  }
+}
+
 
     .logo {
         font-size: 2rem;

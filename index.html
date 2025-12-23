@@ -6,8 +6,10 @@
     <title>Responsive Personal Portfolio website Design</title>
     <!-- Awesome icon -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-    <!-- box icon -->
-     <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+  
+     <!-- Boxicons CDN -->
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
     <!-- custom css -->
      <link rel="stylesheet" href="css/style.css">
 </head>
@@ -16,15 +18,19 @@
         <header class="header">
             <a href="#" class="logo">Portfolio</a>
 
-            <i class='bxr  bx-menu' id="menu-icon"></i> 
+          <!-- Menu Icon -->
+<i class='bx bx-menu' id="menu-icon"></i>
 
-            <nav class="navbar">
-                <a href="#home" class="active">Home</a>
-                <a href="pages/about.html">About</a>
-                <a href="pages/services.html">Services</a>
-                <a href="pages/portfolio.html">Portfolio</a>
-                <a href="pages/contact.HTML">Contact</a>
-            </nav>
+<!-- Navbar -->
+<nav class="navbar">
+    <a href="#home" class="active">Home</a>
+    <a href="pages/about.html">About</a>
+    <a href="pages/services.html">Services</a>
+    <a href="pages/portfolio.html">Portfolio</a>
+    <a href="pages/contact.html">Contact</a>
+</nav>
+
+
         </header>
 
         <!-- home section design -->
@@ -47,6 +53,15 @@
             </div>
 
         </section>
+<script>
+let menuIcon = document.querySelector('#menu-icon');
+let navbar = document.querySelector('.navbar');
+
+menuIcon.onclick = () => {
+    navbar.classList.toggle('active');
+};
+</script>
+
 
         <!-- scroll reveal -->
          <script src="https://unpkg.com/scrollreveal"></script>
